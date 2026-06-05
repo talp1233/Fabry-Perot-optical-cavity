@@ -1,28 +1,7 @@
 """
 Transfer Matrix Method (TMM) Simulation of a Fabry-Perot Optical Cavity
 ========================================================================
-Author: Tal
-Project: Portfolio project for Prof. Avi Zadok's lab (Technion EE)
 
-Computes:
-  - Transmission & reflection spectra with configurable mirror reflectivity
-  - Resonant frequencies and wavelengths
-  - Free Spectral Range (FSR), Finesse, Q-factor
-  - Intracavity field distribution
-  - Comparison: low-R vs high-R mirrors
-
-Theory:
-  Each layer is represented by two 2x2 matrices:
-    - Interface matrix D_ij: handles reflection/transmission at boundary
-    - Propagation matrix P_j: handles phase accumulation through layer
-  
-  For mirrors with arbitrary reflectivity R (e.g. dielectric coatings):
-    - Mirror matrix models the mirror as a lossless element
-      with field coefficients r = sqrt(R), t = sqrt(1-R)
-  
-  Total transfer matrix: M = M_mirror1 * P_cavity * M_mirror2
-  Transmission: t = 1/M[0,0], T = |t|^2
-"""
 
 import numpy as np
 import matplotlib.pyplot as plt
